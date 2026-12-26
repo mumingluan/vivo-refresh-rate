@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>应用 144Hz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>应用 144Hz</h1>
+    <p>选中的应用使用 144Hz 刷新率策略。游戏实际帧率仍取决于游戏设置，温控和省电限制仍然生效。</p>
+  </header>
+  <section class="tools" aria-label="筛选应用">
+    <label class="search"><span>搜索应用</span><input id="search" type="search" placeholder="应用名称或包名" autocomplete="off" disabled></label>
+    <div class="filters"><label><input id="selectedOnly" type="checkbox" disabled>只看已选择</label><button id="reload" type="button">刷新列表</button></div>
+  </section>
+  <p id="status" role="status" aria-live="polite">正在读取用户应用…</p>
+  <section id="apps" aria-label="用户应用" aria-busy="true"></section>
+  <p id="empty" hidden>没有匹配的应用。试试其他名称或包名。</p>
+  <details><summary>生效与恢复</summary><p>保存后切出并重新进入目标应用。取消勾选并保存会恢复该应用的策略。名单会在 KSU 加载模块后重新应用；若系统更新了云策略，可以再次点击保存。</p><p>临时 root 失效时，需要先恢复 root 并加载模块。仅在 KSU 中禁用模块不会立刻撤销本次启动的内存策略；可先取消勾选并保存，或重启恢复。</p></details>
+</main>
+<footer><div><span id="count">未选择应用</span><button id="save" type="button" disabled>保存并应用</button></div></footer>
+</body>
+</html>

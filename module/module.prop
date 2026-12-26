@@ -1,0 +1,6 @@
+id=vivo_refresh_rate
+name=vivo 应用 144Hz
+version=1.0.4
+versionCode=5
+author=Axuan
+description=通过 vivo 原生 RMS 策略，为选中的用户应用启用 144Hz。支持 KSU WebUI，无常驻进程。
